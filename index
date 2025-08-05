@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>PP'S Burg (Picanha Premium)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff7e6; /* Cor de fundo clara */
+            color: #333;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #FF5733; /* Vermelho */
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px; /* Aumentei o padding para deixar mais espaço */
+            position: relative;
+        }
+
+        header h1 {
+            font-family: 'Impact', sans-serif;
+            font-size: 160px; /* Aumentei ainda mais o tamanho da fonte */
+            font-weight: bold;
+            color: #FF9F00; /* Laranja */
+            margin: 0;
+            letter-spacing: 10px; /* Aumentei o espaçamento entre as letras */
+            text-transform: uppercase;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        header p {
+            font-size: 28px;
+            color: #fff;
+            margin: 20px 0 0;
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+        }
+
+        /* Navegação */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #FF4500; /* Vermelho mais forte */
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: #fff;
+            font-size: 18px;
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            background-color: #FF9F00; /* Laranja */
+            border-radius: 5px;
+        }
+
+        /* Container de produtos */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .hamburguer-lista {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .hamburguer {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .hamburguer img {
+            width: 100%;
+            max-height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .hamburguer h2 {
+            color: #FF5733; /* Vermelho */
+            font-size: 28px;
+            margin: 10px 0;
+        }
+
+        .hamburguer p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        /* Botões */
+        .btn {
+            background-color: #FF9F00; /* Laranja */
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+
+        .btn:hover {
+            background-color: #FF5733; /* Vermelho */
+        }
+
+        /* Carrinho */
+        .carrinho {
+            background-color: #FF5733;
+            color: #fff;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .carrinho p {
+            font-size: 20px;
+            margin: 0;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #FF5733; /* Vermelho */
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #FF9F00; /* Laranja */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Seções de Contato */
+        .contact {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .contact a {
+            font-size: 18px;
+            color: #FF5733;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            color: #FF9F00; /* Laranja */
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PP'S</h1>
+</header>
+
+<nav>
+    <a href="#hamburgers">Lanches</a>
+    <a href="#fale-comigo">Fale Conosco</a>
+    <a href="https://www.ifood.com.br" target="_blank">Peça pelo iFood</a>
+</nav>
+
+<div class="container">
+    <section id="hamburgers" class="hamburguer-lista">
+        <div class="hamburguer">
+            <img src="https://ogimg.infoglobo.com.br/in/22318020-42b-a9d/FT1086A/760/HOB_Costela-BBQ_Credito-Ezio-Philot-e-Vinicius-Oliveira-1.jpg" alt="Picanha Clássica">
+            <h2>Picanha Clássica</h2>
+            <p>Pão brioche, 180g de picanha moída, queijo prato ou cheddar, alface, tomate e maionese de alho.</p>
+            <p>R$ 28,90</p>
+            <button class="btn" onclick="adicionarCarrinho('Picanha Clássica', 28.90)">Adicionar ao Carrinho</button>
+        </div>
+        <div class="hamburguer">
+            <img src="https://supermercadosrondon.com.br/guiadecarnes/images/postagens/quer_fazer_hamburger_artesanal_perfeito_2019-05-14.jpg" alt="Picanha BBQ">
+            <h2>Picanha BBQ</h2>
+            <p>Pão de cebola, 180g de picanha moída, queijo cheddar, cebola roxa grelhada, bacon, molho barbecue e maionese de mostarda e mel.</p>
+            <p>R$ 32,90</p>
+            <button class="btn" onclick="adicionarCarrinho('Picanha BBQ', 32.90)">Adicionar ao Carrinho</button>
+        </div>
+        <div class="hamburguer">
+            <img src="https://www.plasutil.com.br/wp-content/uploads/2022/04/Hamburguer.jpg" alt="Picanha Trufada">
+            <h2>Picanha Trufada</h2>
+            <p>Pão brioche, 180g de picanha moída, queijo gruyère, cogumelos salteados, rúcula, maionese trufada e molho de mostarda Dijon.</p>
+            <p>R$ 35,90</p>
+            <button class="btn" onclick="adicionarCarrinho('Picanha Trufada', 35.90)">Adicionar ao Carrinho</button>
+        </div>
+    </section>
+
+    <div id="carrinho" class="carrinho">
+        <p><strong>Itens no Carrinho:</strong> <span id="itensCarrinho">Nenhum</span></p>
+        <p><strong>Total:</strong> R$ <span id="totalCompra">0.00</span></p>
+    </div>
+
+    <div id="fale-comigo" class="contact">
+        <p>Fale conosco: <a href="tel:+5519991507640">+55 19 00150-7640</a></p>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; PP'S Burg | SINCE 2009</p>
+</footer>
+
+<script>
+    let carrinho = [];
+    let totalCompra = 0;
+
+    function adicionarCarrinho(hamburguer, valor) {
+        carrinho.push(hamburguer + ' - R$ ' + valor.toFixed(2));
+        totalCompra += valor;
+        
+        document.getElementById('itensCarrinho').innerText = carrinho.join(', ') || 'Nenhum';
+        document.getElementById('totalCompra').innerText = totalCompra.toFixed(2);
+    }
+</script>
+
+</body>
+</html>
